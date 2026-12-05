@@ -88,7 +88,7 @@ describe('OrangeHRM Recruitment Automation', () => {
     });
 
     
-   it('TC_REC_007 =View Candidate Details', () => {
+   it('TC_REC_008 =View Candidate Details', () => {
         recruitment.openCandidates();
 
         recruitment.searchCandidate('John');
